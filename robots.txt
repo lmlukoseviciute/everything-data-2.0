@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lmlukoseviciute.github.io/everything-data-2.0/sitemap.xml

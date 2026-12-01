@@ -1,0 +1,280 @@
+[
+  {
+    "slug": "hockey_pipeline",
+    "title": "Hockey data pipeline",
+    "categories": [
+      "Data engineering",
+      "Analytics engineering"
+    ],
+    "stack": [
+      "Python",
+      "PostgreSQL",
+      "dbt",
+      "Airflow",
+      "Streamlit"
+    ],
+    "summary": "From scraped sports records to tested data models and an interactive analytics dashboard.",
+    "repo": "https://github.com/lmlukoseviciute/hockey-data-analysis",
+    "access": "private",
+    "kind": "pipeline",
+    "article": "content/articles/hockey_pipeline.html",
+    "note": "Historical sandbox data. The pipeline and dashboard run locally with Docker; the repository is private."
+  },
+  {
+    "slug": "support_analytics",
+    "title": "Support analytics, end to end",
+    "categories": [
+      "Analytics engineering",
+      "Data analysis"
+    ],
+    "stack": [
+      "SQL",
+      "dbt",
+      "Python",
+      "DuckDB",
+      "SQLite"
+    ],
+    "summary": "Turning fragmented support records into traceable metrics, analytical models, and clearer reporting.",
+    "repo": "https://github.com/lmlukoseviciute/Strategic_Customer_Support_Analytics",
+    "access": "public",
+    "kind": "model",
+    "article": "content/articles/support_analytics.html",
+    "note": "Generated portfolio sample for a fictional Game Company. These are demonstration results, not real customer data or company performance.",
+    "demo": "demos/support-dashboard.html",
+    "image": "images/support-dashboard.webp"
+  },
+  {
+    "slug": "book_agent",
+    "title": "An evaluated book-shopping agent",
+    "categories": [
+      "ML & AI",
+      "Data engineering"
+    ],
+    "stack": [
+      "LangGraph",
+      "LangSmith",
+      "PostgreSQL",
+      "Python"
+    ],
+    "summary": "A tool-using assistant built around a frozen book catalogue, explicit constraints, and repeatable evaluations.",
+    "repo": "https://github.com/lmlukoseviciute/book_recomendation_agent",
+    "access": "private",
+    "kind": "agent",
+    "article": "content/articles/book_agent.html",
+    "note": "Books to Scrape is a sandbox with demonstration prices and ratings. The repository is private; live agent use requires API credentials."
+  },
+  {
+    "slug": "who_tb",
+    "title": "Global tuberculosis trends",
+    "categories": [
+      "Data analysis",
+      "Data engineering"
+    ],
+    "stack": [
+      "Python",
+      "pandas",
+      "Plotly"
+    ],
+    "summary": "Combining WHO and World Bank data to explore tuberculosis, population, and income across countries.",
+    "repo": "https://github.com/lmlukoseviciute/who_tb_data",
+    "access": "public",
+    "article": "content/articles/who_tb.html",
+    "image": "images/who_tb.webp",
+    "kind": "analysis",
+    "note": "Public-data study combining WHO tuberculosis records with World Bank population and income data."
+  },
+  {
+    "slug": "lithuania_suicide",
+    "title": "Public health trends in Lithuania",
+    "categories": [
+      "Data analysis"
+    ],
+    "stack": [
+      "Python",
+      "pandas",
+      "Visualization"
+    ],
+    "summary": "Exploring annual counts and rates by gender in Lithuanian public health data from 2001–2024.",
+    "repo": "https://github.com/lmlukoseviciute/lithuania_suicide",
+    "access": "public",
+    "article": "content/articles/lithuania_suicide.html",
+    "image": "images/lithuania_suicide.webp",
+    "kind": "analysis",
+    "note": "Historical public-health analysis based on Lithuanian Institute of Hygiene data."
+  },
+  {
+    "slug": "travel_insurance",
+    "title": "Travel insurance prediction",
+    "categories": [
+      "ML & AI",
+      "Data analysis"
+    ],
+    "stack": [
+      "Python",
+      "scikit-learn",
+      "Statistics"
+    ],
+    "summary": "From exploratory analysis and hypothesis testing to a comparison of supervised classifiers.",
+    "repo": "https://github.com/lmlukoseviciute/access-request",
+    "access": "request",
+    "article": "content/articles/travel_insurance.html",
+    "image": "images/travel_insurance.webp",
+    "kind": "analysis",
+    "note": "Educational modeling project using a public travel-insurance dataset from India, collected in 2017–2019."
+  },
+  {
+    "slug": "titanic",
+    "title": "Titanic survival prediction",
+    "categories": [
+      "ML & AI",
+      "Data analysis"
+    ],
+    "stack": [
+      "Python",
+      "Random Forest",
+      "pandas"
+    ],
+    "summary": "Exploring passenger characteristics and building a reproducible classification workflow.",
+    "repo": "https://github.com/lmlukoseviciute/titanic_survival_prediction",
+    "access": "public",
+    "article": "content/articles/titanic.html",
+    "image": "images/titanic.webp",
+    "kind": "analysis",
+    "note": "Educational machine-learning project using the Titanic dataset."
+  },
+  {
+    "slug": "cancer_reg",
+    "title": "Breast cancer classification",
+    "categories": [
+      "ML & AI",
+      "Data analysis"
+    ],
+    "stack": [
+      "Python",
+      "Logistic regression",
+      "scikit-learn"
+    ],
+    "summary": "An educational classification study using the Wisconsin Diagnostic dataset.",
+    "repo": "https://github.com/lmlukoseviciute/Cancer-Regression",
+    "access": "public",
+    "article": "content/articles/cancer_reg.html",
+    "image": "images/cancer_reg.webp",
+    "kind": "analysis",
+    "note": "Educational classification study using the Wisconsin Diagnostic dataset. This model is not a clinical diagnostic tool."
+  },
+  {
+    "slug": "red_wine",
+    "title": "Understanding wine quality",
+    "categories": [
+      "Data analysis",
+      "ML & AI"
+    ],
+    "stack": [
+      "Python",
+      "Regression",
+      "Statistics"
+    ],
+    "summary": "Investigating relationships between physicochemical measurements and wine quality ratings.",
+    "repo": "https://github.com/lmlukoseviciute/access-request",
+    "access": "request",
+    "article": "content/articles/red_wine.html",
+    "image": "images/red_wine.webp",
+    "kind": "analysis",
+    "note": "Observational analysis of the UCI red wine quality dataset. Associations do not establish causation."
+  },
+  {
+    "slug": "fast_food",
+    "title": "Which promotion performs best?",
+    "categories": [
+      "Data analysis"
+    ],
+    "stack": [
+      "Python",
+      "A/B testing",
+      "Statistics"
+    ],
+    "summary": "Comparing three promotional strategies using sales distributions and statistical tests.",
+    "repo": "https://github.com/lmlukoseviciute/access-request",
+    "access": "request",
+    "article": "content/articles/fast_food.html",
+    "image": "images/fast_food.webp",
+    "kind": "analysis",
+    "note": "Portfolio experiment analysis comparing three promotional strategies over four weeks."
+  },
+  {
+    "slug": "cats",
+    "title": "Game retention experiment",
+    "categories": [
+      "Data analysis"
+    ],
+    "stack": [
+      "Python",
+      "A/B testing",
+      "Statistics"
+    ],
+    "summary": "Examining the relationship between gate placement and player retention in Cookie Cats.",
+    "repo": "https://github.com/lmlukoseviciute/access-request",
+    "access": "request",
+    "article": "content/articles/cats.html",
+    "image": "images/cats.webp",
+    "kind": "analysis",
+    "note": "Portfolio analysis of the Cookie Cats gate-placement experiment, including effect size and uncertainty."
+  },
+  {
+    "slug": "mental_health",
+    "title": "Mental health in the tech industry",
+    "categories": [
+      "Data analysis"
+    ],
+    "stack": [
+      "Python",
+      "pandas",
+      "Statistics"
+    ],
+    "summary": "Exploring reported conditions and workplace perceptions in OSMI survey data.",
+    "repo": "https://github.com/lmlukoseviciute/access-request",
+    "access": "request",
+    "article": "content/articles/mental_health.html",
+    "image": "images/mental_health.webp",
+    "kind": "analysis",
+    "note": "Survey analysis using OSMI data from 2014–2019. Findings describe survey respondents, not population prevalence."
+  },
+  {
+    "slug": "coursera",
+    "title": "Exploring online learning",
+    "categories": [
+      "Data analysis"
+    ],
+    "stack": [
+      "Python",
+      "pandas",
+      "Visualization"
+    ],
+    "summary": "Understanding course ratings, difficulty, and subject patterns in a Coursera dataset.",
+    "repo": "https://github.com/lmlukoseviciute/access-request",
+    "access": "request",
+    "article": "content/articles/coursera.html",
+    "image": "images/coursera.webp",
+    "kind": "analysis",
+    "note": "Exploratory analysis of a public dataset of 891 Coursera courses."
+  },
+  {
+    "slug": "spotify",
+    "title": "The sound of Spotify’s top 50",
+    "categories": [
+      "Data analysis"
+    ],
+    "stack": [
+      "Python",
+      "pandas",
+      "Visualization"
+    ],
+    "summary": "Exploring genre, artist representation, and audio features in the top tracks of 2020.",
+    "repo": "https://github.com/lmlukoseviciute/access-requests",
+    "access": "public",
+    "article": "content/articles/spotify.html",
+    "image": "images/spotify.webp",
+    "kind": "analysis",
+    "note": "Exploratory analysis of Spotify’s top 50 most-streamed tracks of 2020."
+  }
+]

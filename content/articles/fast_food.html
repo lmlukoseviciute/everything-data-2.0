@@ -1,0 +1,42 @@
+<section>
+<h2>Overview</h2>
+<p>The new product was introduced at multiple randomly selected locations, with each location assigned one of the three promotional
+            strategies. Weekly sales data for the new item were collected over a four-week period to measure the performance of each campaign. This
+            <a href="https://www.kaggle.com/datasets/chebotinaa/fast-food-marketing-campaign-ab-test" rel="noopener noreferrer" target="_blank">
+                Kaggle dataset
+            </a>
+            captures sales data from a fast-food chain's A/B testing of three different marketing campaigns over four weeks. It includes
+             information on store locations, market characteristics, promotional strategies, and sales performance.
+        </p>
+<h2>Key Highlights</h2>
+<ul>
+<li>Performed EDA on the dataset. You can see some examples of visualisations below.</li>
+</ul>
+<div>
+<div>
+
+<img alt="Scatter plot" decoding="async" height="1046" loading="lazy" src="../../images/projects/fast_food/sales_by_cat.webp" width="2132"/>
+
+<p>Figure 1: Sales distribution in different categories.</p>
+</div>
+</div>
+<ul>
+<li>Different statistical tests to compare the distributions of sales were performed. You can see some examples of visualisations below.</li>
+</ul>
+<div>
+<div>
+
+<img alt="Sales " decoding="async" height="490" loading="lazy" src="../../images/projects/fast_food/sales_dist_by_prom.webp" width="790"/>
+
+<p>Figure 2: Sales distribution by promotion group.</p>
+</div>
+</div>
+<ul>
+<li>A Kruskal-Wallis H test indicated significant differences in sales between at least one pair of promotional groups.
+                 Follow-up Mann-Whitney U tests revealed that Promotions 1 and 3 performed best, while Promotion 2 was significantly
+                 worse in terms of generated sales.</li>
+<li>Although the median sales for Promotion 1 (55.39) was slightly higher than Promotion 3 (51.16), the difference
+                was not statistically significant. Therefore, other considerations—such as implementation cost, operational
+                feasibility, or scalability—should factor into the final decision between these top-performing campaigns.</li>
+</ul>
+</section>

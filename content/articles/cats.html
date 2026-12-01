@@ -1,0 +1,42 @@
+<section>
+<h2>Overview</h2>
+<p> This analysis explores the impact of a game design change in
+            <a href="https://www.kaggle.com/datasets/mursideyarkin/mobile-games-ab-testing-cookie-cats" rel="noopener noreferrer" target="_blank">
+                Cookie Cats
+            </a>
+              a popular mobile puzzle game.
+            Specifically, it examines the effect of shifting the game's first content gate from level 30 to level 40
+            on player engagement and retention. To assess this, an A/B test was conducted involving 90,189 new players,
+            who were randomly assigned to one of two groups: a control group with the gate at level 30 (gate_30)
+            and a test group with the gate at level 40 (gate_40).
+        </p>
+<h2>Key Highlights</h2>
+<p> There was a statistically significant difference in 7-day retention between the groups. However:
+            <ul>
+<li>The risk difference was only 0.008, meaning 0.8% more users were retained in gate_30 than in gate_40.</li>
+<li>This small effect size could be:
+                <ul>
+<li>A real but minor impact of gate placement</li>
+<li>A result of bias introduced by SRM</li>
+<li>Or a behavioral artifact — players may have lost interest earlier than encountering level 40.</li>
+</ul>
+</li>
+</ul>
+</p>
+<div>
+<!-- Column 1 -->
+<div>
+<div>
+<img alt="Numerical features by category distribution" decoding="async" height="490" loading="lazy" src="../../images/projects/cats/countplots.webp" width="1790"/>
+<p>Figure 1: Countplots in different versions by category.</p>
+</div>
+</div>
+<!-- Column 2 -->
+<div>
+<div>
+<img alt="Numerical distribution" decoding="async" height="390" loading="lazy" src="../../images/projects/cats/ret_times.webp" width="523"/>
+<p>Figure 2: Retention times with 95% confidence intervals in different versions.</p>
+</div>
+</div>
+</div>
+</section>

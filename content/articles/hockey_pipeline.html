@@ -1,0 +1,16 @@
+<section>
+<h2>The question</h2>
+<p>How can historical hockey records become a reliable dataset for exploring team performance, consistency, and the relationship between scoring and winning? This project connects extraction, storage, transformation, orchestration, and visualization in one reproducible local workflow.</p>
+<h2>From source to dashboard</h2>
+<p>The Python scraper discovers pagination on Scrape This Site’s hockey sandbox and fetches pages with concurrency limited to three. It preserves source fields in PostgreSQL before dbt cleans and models the selected batch. Airflow invokes the same pipeline entry point used by the command line.</p>
+<div aria-label="Pipeline stages in order" class="flow"><div><small>EXTRACT</small>Python scraper</div><div><small>LOAD</small>PostgreSQL raw</div><div><small>TRANSFORM</small>dbt staging</div><div><small>MODEL</small>Dimensions &amp; marts</div><div><small>EXPLORE</small>Streamlit dashboard</div><div><small>ORCHESTRATE</small>Airflow runs the pipeline</div></div>
+<h2>Engineering decisions</h2>
+<ul><li><strong>Raw-first loading:</strong> source field text remains available for tracing transformations and investigating unexpected values.</li><li><strong>Retry identity:</strong> a deterministic run ID supports retries; a transaction replaces only the matching raw batch.</li><li><strong>Concurrency control:</strong> a PostgreSQL advisory lock prevents overlapping manual and scheduled runs.</li><li><strong>Explicit data quality:</strong> tests cover parsing, database retries, and analytical models. Failed parsing does not publish an incomplete raw snapshot.</li><li><strong>One analytical store:</strong> PostgreSQL serves the data models and dashboard. Optional Metabase can query the same marts.</li></ul>
+<h2>What you can explore</h2>
+<p>The Streamlit interface provides season and team filters, win-percentage rankings, scoring comparisons, historical trajectories, and a view of pipeline run health. Filtered observations can be downloaded as CSV.</p>
+<h2>Trade-offs and next steps</h2>
+<p>This is an ELT workflow: transformation happens after loading into PostgreSQL. The source is historical, so Airflow runs manually by default. Team labels do not establish franchise identity, season lengths vary, and missing overtime losses remain null.</p>
+<p>dbt publishes models individually; a failed run can leave mixed model versions. Atomic promotion is a future improvement. The dashboard requires a running PostgreSQL service and is not hosted by this static portfolio.</p>
+<h2>Explore the project</h2>
+<p>The private repository contains the scraper, PostgreSQL bootstrap, dbt models, Airflow configuration, dashboard, tests, and Docker setup. A code walkthrough is available on request.</p>
+</section>

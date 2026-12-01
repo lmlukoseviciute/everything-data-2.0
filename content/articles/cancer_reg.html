@@ -1,0 +1,59 @@
+<section>
+<h2>Overview</h2>
+<p>For this classification task, we used the Breast Cancer Wisconsin Diagnostic Dataset available
+             from sklearn.datasets. This dataset is widely used for binary classification and contains
+              30 numerical features computed from digitized images of breast masses.
+             The goal is to predict whether a tumor is malignant (0) or benign (1) based on the given features.</p>
+<h2>Key Highlights</h2>
+<ul>
+<li>Performed EDA on the dataset. You can see some examples of visualisations below.</li>
+</ul>
+<div>
+<div>
+
+<img alt="Scatter plot" decoding="async" height="1637" loading="lazy" src="../../images/projects/cancer_reg/pairwise_scatter.webp" width="1987"/>
+
+<p>Figure 1: Example pairwise scatter plot of some features.</p>
+</div>
+</div>
+<ul>
+<li>Correlation analyses of features.</li>
+</ul>
+<div>
+<div>
+
+<img alt="Correlation Heatmap" decoding="async" height="1138" loading="lazy" src="../../images/projects/cancer_reg/coorelation_analyses.webp" width="1206"/>
+
+<p>Figure 2: Pearson's correlation coefficients heatmaps.</p>
+</div>
+</div>
+<ul>
+<li>The logistic regression model performed exceptionally well on the test set.</li>
+<li>Accuracy: 0.974 — indicating that nearly 97% of predictions were correct.</li>
+<li>Confusion Matrix: Only 3 misclassifications out of 114 samples (1 false positive, 2 false negatives).</li>
+<li>Precision &amp; Recall: Both classes achieved high scores, with precision and recall ranging from 0.96 to 0.99,
+                reflecting strong performance in detecting both malignant and benign cases.</li>
+<li>F1-Score: Balanced around 0.97–0.98, showing that the model maintains both high precision and recall.</li>
+<li>ROC AUC Score: 0.997 — suggesting excellent discriminatory ability, very close to perfect classification.</li>
+</ul>
+<div>
+<!-- Column 1 -->
+<div>
+<div>
+
+<img alt="Confusion matrix" decoding="async" height="390" loading="lazy" src="../../images/projects/cancer_reg/conf_matrix.webp" width="590"/>
+
+<p>Figure 3: Confusion matrix of logistic regression model.</p>
+</div>
+</div>
+<!-- Column 2 -->
+<div>
+<div>
+
+<img alt="ROC curve" decoding="async" height="390" loading="lazy" src="../../images/projects/cancer_reg/roc.webp" width="590"/>
+
+<p>Figure 4: Receiver Operating Characteristic Curve</p>
+</div>
+</div>
+</div>
+</section>

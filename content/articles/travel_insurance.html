@@ -1,0 +1,67 @@
+<section>
+<h2>Overview</h2>
+<p>This project analyzes a
+            <a href="https://www.kaggle.com/datasets/tejashvi14/travel-insurance-prediction-data" rel="noopener noreferrer" target="_blank">
+                Kaggle dataset
+            </a>
+            from India collected in 2017–2019 to predict whether a customer will purchase travel insurance using supervised machine learning.
+            The data includes demographic and behavioral attributes like age, travel history, and employment type.
+            Also two hypotheses were tested: insurance buyers have higher incomes, and individuals who have traveled abroad earn more than those who haven’t.</p>
+<h2>Key Highlights</h2>
+<ul>
+<li>Performed data cleaning and EDA on the dataset. You can see some examples of visualisations below.</li>
+</ul>
+<div>
+<!-- Column 1 -->
+<div>
+<div>
+<img alt="Numerical features by category distribution" decoding="async" height="1127" loading="lazy" src="../../images/projects/travel_insurance/num_by_cat_data.webp" width="2390"/>
+<p>Figure 1: Numerical feature distribution by category.</p>
+</div>
+<div>
+<img alt="Travel History Barplot" decoding="async" height="530" loading="lazy" src="../../images/projects/travel_insurance/cat_by_cat_data.webp" width="1989"/>
+<p>Figure 2: Travel insurance buyers distribution by category.</p>
+</div>
+</div>
+<!-- Column 2 -->
+<div>
+<div>
+<img alt="Numerical distribution" decoding="async" height="496" loading="lazy" src="../../images/projects/travel_insurance/num_distrib.webp" width="620"/>
+<p>Figure 3: Distribution of numerical features.</p>
+</div>
+</div>
+</div>
+<ul>
+<li>Correlation analyses of features.</li>
+</ul>
+<div>
+<div>
+<img alt="Income vs Insurance Purchase" decoding="async" height="733" loading="lazy" src="../../images/projects/travel_insurance/coorelation_analyses.webp" width="1676"/>
+<p>Figure 4: PhiK and Spearman's correlation coefficients heatmaps.</p>
+</div>
+</div>
+<ul>
+<li>Hypotheses testing using Mann–Whitney U tests and Kolmogorov–Smirnov tests
+                 showed that customers who bought travel insurance tend to have higher annual income than those who did not. Also customers who had ever travel
+                 tend to have higher annual income than those who did not. </li>
+<li>Trained Logistic Regression, Decision Tree, Random Forest, K-Nearest Neighbors,
+                and Support Vector Machine models. After evaluating all models,
+                the top 3 performers based on F1 score were combined into a Voting Classifier.</li>
+</ul>
+<div>
+<!-- Column 1 -->
+<div>
+<div>
+<img alt="Numerical features by category distribution" decoding="async" height="1489" loading="lazy" src="../../images/projects/travel_insurance/decition_surf.webp" width="1765"/>
+<p>Figure 5: Decision surfaces of ML models.</p>
+</div>
+</div>
+<!-- Column 2 -->
+<div>
+<div>
+<img alt="Numerical distribution" decoding="async" height="989" loading="lazy" src="../../images/projects/travel_insurance/conf_matrices.webp" width="1497"/>
+<p>Figure 6: Confusion matrices of ML models.</p>
+</div>
+</div>
+</div>
+</section>

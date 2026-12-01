@@ -1,0 +1,17 @@
+<section>
+<h2>The question</h2>
+<p>Can a book-shopping assistant give recommendations that respect a user’s category, budget, and requested number of books—and can those behaviors be evaluated consistently? This project combines a frozen catalogue with tool-based retrieval and a repeatable evaluation workflow.</p>
+<h2>How the assistant works</h2>
+<p>A Python scraper creates a versioned snapshot of Books to Scrape. The same snapshot is loaded into PostgreSQL and used to construct the evaluation dataset. A LangGraph assistant retrieves catalogue records with tools instead of treating its own memory as a product database.</p>
+<div aria-label="Agent data flow" class="flow"><div><small>COLLECT</small>Scraped book catalogue</div><div><small>FREEZE</small>Versioned snapshot</div><div><small>STORE</small>PostgreSQL catalogue</div><div><small>RETRIEVE</small>Read-only SQL tools</div><div><small>RESPOND</small>LangGraph assistant</div><div><small>EVALUATE</small>LangSmith experiments</div></div>
+<h2>Tools and constraints</h2>
+<ul><li><strong>list_categories:</strong> discover the categories available in the catalogue.</li><li><strong>search_books:</strong> retrieve matching records with parameterized SQL.</li><li><strong>get_book_details:</strong> inspect the description and details of a selected book.</li><li><strong>calculate_total:</strong> check the cost of a proposed selection.</li></ul>
+<p>Read-only database access and a fixed snapshot keep retrieval scoped. Tool rounds and repair attempts are capped. Ambiguous requests such as “£30 for three books” should be clarified before interpreting a total or per-book budget.</p>
+<h2>Evaluation design</h2>
+<p>The workflow builds 30 questions against the frozen catalogue, with 20 development questions and 10 held-out questions. Baseline and improved experiments change only the prompt: the model, tools, graph, snapshot, and evaluators remain the same.</p>
+<p>The evaluation dataset is separate from the catalogue, and the assistant does not receive the answer key. The repository includes commands for experiment execution and report export. No accuracy improvement or cost reduction is claimed here without a completed experiment report.</p>
+<h2>Trade-offs and next steps</h2>
+<p>The catalogue uses sandbox prices and ratings, not live commercial data. Local use requires PostgreSQL plus the relevant API credentials. The Streamlit chat interface and agent backend cannot run on a static GitHub Pages site.</p>
+<h2>Explore the project</h2>
+<p>The private repository includes the scrape-and-load workflow, agent tools, chat interface, and evaluation setup. A walkthrough is available on request.</p>
+</section>
